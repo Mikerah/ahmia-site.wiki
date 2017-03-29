@@ -1,0 +1,5 @@
+# About the Ahmia Search Engine
+Ahmia is an open source search engine for the Tor Network. It indexes hidden services to make them easily searchable. The Ahmia project's main goal is to make the Tor Network more accessible by making it easier to search for hidden services. Another main goal of the project is to gather interesting statistics and insights about the Tor Network.
+ 
+# About the Tor Project
+The Tor project is the organization that develops the Tor Network. It is run by a fantastic community of volunteers that help develop and maintain the code necessary for the Tor Network. It is also the main developer for the Tor Browser, which enables users to safely access the Tor Network. The Tor Network enables users to improve their privacy and anonymity online. For more information, check out the [Tor Project website](https://www.torproject.org/about/overview.html.en)
